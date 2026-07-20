@@ -1,0 +1,6 @@
+echo "SHELL: $SHELL"
+  echo "\$0: $0"
+  echo "Bash Version: $BASH_VERSION"
+  echo "Current User: $(whoami)"
+  echo "Working Directory: $(pwd)"
+  echo "PATH: $PATH"
